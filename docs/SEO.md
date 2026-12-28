@@ -1,0 +1,2 @@
+# Canonical metadata
+The source base URL generates project-prefix links, eight canonical routes, robots and sitemap. Each original study has unique title, description and Open Graph metadata. Custom 404 is noindex and no canonical. Valid shape query initializes the local bench while canonical stays the bench route. Keep stable study IDs. Do not add real business addresses, actual lighting performance, real clients or commercial schema: the studio is fictional.
