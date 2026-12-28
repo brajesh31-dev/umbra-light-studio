@@ -1,0 +1,2 @@
+# Contributing
+Add original independently drawn forms and truthful conceptual reading notes. Preserve known local shape IDs, bounded graphic effects, native controls and local-only state. Do not include real electrical/architectural advice, photometric claims, commercial products, copyrighted artwork, media or external submissions. Rebuild and verify all gates, distinguish genuine browser from synthetic evidence.
