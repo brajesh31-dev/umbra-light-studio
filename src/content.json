@@ -1,0 +1,8 @@
+{
+ "base":"https://brajesh31-dev.github.io/umbra-light-studio/",
+ "studies":[
+ {"id":"sphere","number":"01","title":"Round in twilight","kind":"Spherical study","summary":"An original imagined still life with a quiet curved surface and a broad shadow field.","note":"The curved highlight provides an entry point for the eye. Moving the illustrative light direction changes that highlight and the opposite shadow field. The graphic is not a real photograph, lighting measurement or product."},
+ {"id":"prism","number":"02","title":"Planes at dusk","kind":"Angular study","summary":"A conceptual folded prism drawn with alternating pale and deep teal planes.","note":"The contrast between planes makes the shape legible. A changed directional marker displaces the abstract shadow and gradient center, without claiming a simulated physical lighting result."},
+ {"id":"arch","number":"03","title":"A passage of light","kind":"Opening study","summary":"An original geometric arch with a central opening and softly illuminated outer field.","note":"A shadow can visually anchor the form while the opening remains distinct. The bench explores simple graphical geometry, not a real architectural site, optical specification or electrical plan."}
+ ]
+}
