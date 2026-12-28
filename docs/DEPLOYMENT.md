@@ -1,0 +1,2 @@
+# Deployment draft
+Set the actual project-prefix base URL and regenerate. The pinned Pages workflow verifies deterministic/static, model, actual app synthetic DOM, HTTP and genuine installed Chrome before uploading the verified site, then deploys separately from main with narrow Pages/id-token permissions. CodeQL scans JS/Python/Actions. Fix actual findings rather than weaken tests. Owner configuration and successful hosted browser verification are required. No public release, registry, licence grant or commercial action is included.
