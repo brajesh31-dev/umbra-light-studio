@@ -1,0 +1,1 @@
+Fictional original visual illumination study studio. All geometric artwork, text and code authored independently. No actual photographs, real sites, physical illumination or electrical/architectural specifications, actual clients or copied assets. No licence grant/publication.
